@@ -45,6 +45,21 @@
 .icon-sticky-note:before { content: '\f249'; }
 
 /* '' */
+.icon-graduation-cap:before { content: '\f19d'; }
+
+/* '' */
+.icon-space-shuttle:before { content: '\f197'; }
+
+/* '' */
+.icon-rocket:before { content: '\f135'; }
+
+/* '' */
+.icon-rebel:before { content: '\f1d0'; }
+
+/* '' */
+.icon-empire:before { content: '\f1d1'; }
+
+/* '' */
 /*! normalize.css v3.0.2 | MIT License | git.io/normalize */
 html { font-family: sans-serif; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
 
