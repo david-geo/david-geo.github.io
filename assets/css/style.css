@@ -412,7 +412,7 @@ main .about img { max-width: 150px; }
 
 .social { list-style-type: none; padding: 0; margin-top: 0; display: flex; flex-wrap: wrap; justify-content: center; }
 
-.social a { margin-bottom: .5em; }
+.social a { display: block; margin-bottom: .5em; }
 
 .social li i { font-size: 34px; }
 
