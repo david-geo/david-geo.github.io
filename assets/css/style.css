@@ -36,6 +36,9 @@
 .icon-rocket:before { content: '\f135'; }
 
 /* '' */
+.icon-mail-alt:before { content: '\f0e0'; }
+
+/* '' */
 /*! normalize.css v3.0.2 | MIT License | git.io/normalize */
 html { font-family: sans-serif; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
 
