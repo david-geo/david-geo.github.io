@@ -71,6 +71,12 @@
       "css": "rocket",
       "code": 61749,
       "src": "fontawesome"
-    }   
+    },
+    {
+      "uid": "ccc2329632396dc096bb638d4b46fb98",
+      "css": "mail-alt",
+      "code": 61664,
+      "src": "fontawesome"
+    }
   ]
 }
