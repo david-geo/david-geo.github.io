@@ -39,6 +39,9 @@
 .icon-mail-alt:before { content: '\f0e0'; }
 
 /* '' */
+.icon-mail-squared:before { content: '\f199'; }
+
+/* '' */
 /*! normalize.css v3.0.2 | MIT License | git.io/normalize */
 html { font-family: sans-serif; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
 
