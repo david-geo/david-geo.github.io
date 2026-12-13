@@ -46,12 +46,51 @@
     <!-- End goatcounter tag -->
 </head>
   <body>
+  <header class="header">
+
+      <a href="#home" class="brand">
+          <span class="monogram">DG</span>
+      </a>
+
+      <img
+      src="assets/cwru-white.png"
+      alt="Case Western Reserve University"
+      class="cwru-logo"
+      >
+
+      <div class="header-stats">
+
+          <div class="stat">
+              <span class="stat-number">63</span>
+              <span class="stat-label">Earned Credits</span>
+          </div>
+
+          <div class="stat">
+              <span class="stat-number">4.00 / 4.00</span>
+              <span class="stat-label">Cumulative GPA</span>
+          </div>
+
+          <div class="stat">
+              <span class="stat-number">May 2029</span>
+              <span class="stat-label">Expected Date</span>
+          </div>
+
+      </div>
+
+      <nav>
+          <a href="#home">Home</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#certifications">Certifications</a>
+      </nav>
+
+  </header>
     <main class="container">
       <section class="about">
         <img src="assets/portfolio.webp" alt="David Georgiev" width="150" height="150">
-        <h1 id="title">
-          <a href="/">David Georgiev</a>
-        </h1>
+        <h1 id="title">David Georgiev</h1>
         <p class="tagline">Sophomore @ CWRU</p>
         <ul class="social">
           <li>
@@ -84,14 +123,18 @@
             </label>
           </p>
         </div>
+        <div class="last-updated">
+          <span>Last Updated On</span>
+          <time datetime="2026-10-26">Dec 14, 2026</time>
+        </div>        
         <script src="assets/js/darkmode.js"></script>
       </section>
       <section class="content">
-        <div class="posts">
+        <div class="posts" id="home">
           <p class="post post-title">Aerospace engineer in training | Seeking Summer 2027 internships.</p>
           <p>With interests in materials science, propulsion systems, and experimental research, I use this portfolio to showcase the engineering projects, experiments, and technical work that reflect my curiosity, creativity, and growth as an engineer.</p>
         </div>
-        <ul class="posts">
+        <ul class="posts" id="education">
           <li class="posts-labelgroup">
               <h2 class="posts-label"><i class="icon-graduation-cap"></i> EDUCATION</h2>    
           </li>
@@ -134,7 +177,7 @@
             </div>
           </li>
         </ul>
-        <ul class="posts">
+        <ul class="posts" id="experience">
           <li class="posts-labelgroup">
               <h2 class="posts-label"><i class="icon-rocket"></i> EXPERIENCE</h2>    
           </li>
@@ -193,7 +236,7 @@
             </div>
           </li>
         </ul>
-        <ul class="posts">
+        <ul class="posts" id="projects">
           <li class="posts-labelgroup">
               <h2 class="posts-label"><i class="icon-space-shuttle"></i> ACADEMIC AND ENGINEERING PROJECTS</h2>    
           </li>
@@ -234,7 +277,7 @@
             </div>
           </li>                     
         </ul>
-        <ul class="posts">
+        <ul class="posts" id="skills">
           <li class="posts-labelgroup">
               <h2 class="posts-label"><i class="icon-wrench"></i> SKILLS</h2>    
           </li>
@@ -251,7 +294,7 @@
             </div>
           </li>  
         </ul>                 
-        <ul class="posts">
+        <ul class="posts" id="certifications">
           <li class="posts-labelgroup">
             <h2 class="posts-label"><i class="icon-certificate"></i> CERTIFICATIONS</h2>
           </li>

@@ -400,7 +400,16 @@ main .about { display: flex; height: 100vh; padding-bottom: 15vh; min-width: 220
 
 @media screen and (max-width: 768px) { main .about { height: auto; padding: 10vh 0; } }
 
-@media screen and (min-width: 769px) { main .about { position: fixed; max-width: 285px; } }
+@media screen and (min-width: 769px) {
+    main .about {
+        position: fixed;
+        top: var(--header-height);
+        left: 90px;
+        height: calc(100vh - var(--header-height));
+        max-width: 285px;
+        overflow-y: auto;
+    }
+}
 
 main .about h2 { font-size: 22px; margin-top: 25px; margin-bottom: 0; color: #222222; font-weight: normal; }
 
@@ -449,6 +458,98 @@ main .about img { max-width: 150px; }
 @media screen and (max-width: 480px) { .posts, .post-container { margin-left: 20px; margin-right: 20px; } }
 
 @media screen and (max-width: 768px) { .posts, .post-container { padding: 0 !important; margin-top: 0; } }
+
+/* Space for fixed top navigation */
+body {
+    padding-top: var(--header-height);
+}
+
+/* ==============================
+   MOBILE NAVIGATION
+   ============================== */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        min-height: var(--header-height);
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .header nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .header nav a {
+        font-size: 13px;
+    }
+
+    main {
+        margin: 0 10px;
+        flex-direction: column;
+    }
+
+    main .about {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        height: auto;
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+
+    main .content {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        box-sizing: border-box;
+    }
+}
+
+/* Prevent section headings from hiding under fixed navigation */
+html {
+    scroll-padding-top: 110px;
+    scroll-behavior: smooth;
+}
+
+.posts[id],
+.post-container[id] {
+    scroll-margin-top: 5px;
+}
+
+/* Keep top navigation colors consistent in dark mode */
+.header {
+    background-color: #14232e !important;
+}
+
+.header .brand,
+.header nav,
+.header nav a,
+.header .monogram {
+    background-color: transparent !important;
+}
+
+.header .brand,
+.header nav a {
+    color: #ffffff !important;
+}
+
+.header nav a:hover {
+    color: #d99a63 !important;
+}
+
+.header .monogram {
+    border-color: #d99a63;
+}
 
 .post-container { padding-left: 30px; }
 
@@ -656,5 +757,180 @@ green     #859900  operators, other keywords
 .dark #title a, .dark * #title a { color: #fff; }
 
 .dark #title a:hover, .dark * #title a:hover { color: #4da3ff; }
+
+/* ==============================
+   TOP NAVIGATION
+   ============================== */
+
+:root {
+    --header-height: 76px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--header-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+    box-sizing: border-box;
+
+    background-color: #14232e;
+    border-bottom: 2px solid #a34d19;
+
+    color: #ffffff;
+    z-index: 1000;
+}
+
+/* Brand */
+
+.header .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* ==============================
+   HEADER ACADEMIC STATISTICS
+   ============================== */
+
+.header-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(110px, auto));
+    grid-template-rows: 1fr;
+    align-items: stretch;
+    margin-left: 30px;
+    margin-right: auto;
+    background: transparent !important;
+    border: none;
+}
+
+.header-stats .stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 9px 16px;
+    background: transparent !important;
+    border: none !important;
+}
+
+.header-stats .stat-number {
+    color: #ffffff !important;
+    background: transparent !important;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.header-stats .stat-label {
+    color: #b8c2ca !important;
+    background: transparent !important;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+/* CWRU logo */
+.cwru-logo {
+    display: block;
+    width: 110px;
+    height: auto;
+    max-height: 42px;
+    object-fit: contain;
+    margin-left: 22px;
+    background: transparent !important;
+}
+
+/* Academic statistics: dark mode */
+
+.dark .header-stats,
+.dark .header-stats .stat {
+    background-color: #14232e !important;
+}
+
+.dark .header-stats .stat-number {
+    color: #ffffff !important;
+}
+
+.dark .header-stats .stat-label {
+    color: #b8c2ca !important;
+}
+
+/* Navigation links */
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.header nav a:hover {
+    color: #d99a63;
+}
+
+/* Optional monogram */
+
+.header .monogram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #d99a63;
+    border-radius: 4px;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+.last-updated {
+    margin-top: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 11px;
+    color: #777;
+}
+
+.last-updated span {
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-size: 9px;
+}
+
+.last-updated time {
+    font-size: 12px;
+    font-weight: 600;
+    color: inherit;
+}
+
+.dark .last-updated {
+    color: #b8c2ca;
+}
+
 
 /*# sourceMappingURL=style.css.map */
