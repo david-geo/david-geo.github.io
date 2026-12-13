@@ -462,7 +462,7 @@ main .about img { max-width: 150px; }
 
 .post h1, .post h2, .post h3, .post h4, .post h5, .post h6 { font-family: Raleway, sans-serif; }
 
-#posts-label { border-bottom: 1px solid #eee; font-size: 15px; color: #777; text-transform: uppercase; letter-spacing: 0.5px; padding-bottom: 10px; font-weight: normal; }
+.posts-label { border-bottom: 1px solid #eee; font-size: 15px; color: #777; text-transform: uppercase; letter-spacing: 0.5px; padding-bottom: 10px; font-weight: normal; }
 
 .switch { position: relative; display: inline-block; width: 30px; height: 17px; }
 
@@ -503,7 +503,7 @@ green     #859900  operators, other keywords
 
 .dark .social [class^="icon-"], .dark * .social [class^="icon-"] { color: #f6f6f6; }
 
-.dark #posts-label, .dark * #posts-label { color: #f6f6f6; border-bottom: 1px solid #272727; }
+.dark .posts-label, .dark * .posts-label { color: #f6f6f6; border-bottom: 1px solid #272727; }
 
 .dark .highlight, .dark * .highlight { background-color: #002b36; color: #93a1a1; }
 
