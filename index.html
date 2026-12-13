@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://david-geo.github.io/">
-    <link rel="icon" href="assets/portfolio.png">
+    <link rel="icon" href="assets/favicon.png">
     <meta property="og:url" content="https://david-geo.github.io/">
     <meta property="og:site_name" content="David Georgiev">
     <script type="application/ld+json">
@@ -47,7 +47,7 @@
   <body>
     <main class="container">
       <section class="about">
-        <a href="/"><img src="assets/portfolio.png" alt="David Georgiev"></a>
+        <img src="assets/portfolio.png" alt="David Georgiev" width="150" height="150">
         <h1 id="title">
           <a href="/">David Georgiev</a>
         </h1>
@@ -78,8 +78,8 @@
         <div>
           <p><i class="icon-moon"></i> Dark Mode
             <label class="switch"> 
-              <input type="checkbox" id="dark-mode-toggle"> 
-              <span class="slider round" onclick="toggleDarkMode()"></span>
+              <input type="checkbox" id="dark-mode-toggle" aria-label="Dark mode" onchange="toggleDarkMode()">
+              <span class="slider round"></span>
             </label>
           </p>
         </div>
