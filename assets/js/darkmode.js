@@ -1,33 +1,30 @@
-function toggleDarkMode() {
-    const DARK_CLASS = 'dark';
+const DARK_CLASS = 'dark';
 
-    var body = document.querySelector("body");
-    if (body.classList.contains(DARK_CLASS)) {
-        setCookie('theme', 'light');
-        body.classList.remove(DARK_CLASS);
-    } else {
-        setCookie('theme', 'dark');
-        body.classList.add(DARK_CLASS);
-    }
+function applyTheme(isDark) {
+    document.body.classList.toggle(DARK_CLASS, isDark);
+}
+
+function toggleDarkMode() {
+    const isDark = !document.body.classList.contains(DARK_CLASS);
+    applyTheme(isDark);
+    setCookie('theme', isDark ? 'dark' : 'light', 365);
 }
 
 function getCookie(name) {
-    var v = document.cookie.match('(^|;) ?' + name + '=([^;]*)(;|$)');
+    const v = document.cookie.match('(^|;) ?' + name + '=([^;]*)(;|$)');
     return v ? v[2] : null;
 }
+
 function setCookie(name, value, days) {
-    var d = new Date;
-    d.setTime(d.getTime() + 24*60*60*1000*days);
-    document.cookie = name + "=" + value + ";path=/;expires=" + d.toGMTString();
+    const d = new Date();
+    d.setTime(d.getTime() + 24 * 60 * 60 * 1000 * days);
+    document.cookie = name + '=' + value + ';path=/;SameSite=Lax;expires=' + d.toUTCString();
 }
 
-function deleteCookie(name) { setCookie(name, '', -1); }
-
-
+const theme = getCookie('theme');
 const userPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-var theme = getCookie('theme');
-if ( (theme === null && userPrefersDark) || theme === 'dark') {
-    var toggleInput = document.querySelector('#dark-mode-toggle');
-    toggleInput.checked = true;
-    toggleDarkMode();
+
+if (theme === 'dark' || (theme === null && userPrefersDark)) {
+    document.querySelector('#dark-mode-toggle').checked = true;
+    applyTheme(true);
 }
