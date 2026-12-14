@@ -403,9 +403,9 @@ main .about { display: flex; height: 100vh; padding-bottom: 15vh; min-width: 220
 @media screen and (min-width: 769px) {
     main .about {
         position: fixed;
-        top: var(--header-height);
+        top: calc(var(--header-height) + 20px);
         left: 90px;
-        height: calc(100vh - var(--header-height));
+        height: calc(100vh - var(--header-height) - 20px);
         max-width: 285px;
         overflow-y: auto;
     }
