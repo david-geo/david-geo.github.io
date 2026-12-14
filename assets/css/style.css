@@ -784,7 +784,7 @@ green     #859900  operators, other keywords
         box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
     }
     50% {
-        box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.3);
+        box-shadow: 0 0 0 7px rgba(217, 154, 99, 0.5);
     }
 }
 
