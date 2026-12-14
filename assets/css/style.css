@@ -1199,12 +1199,14 @@ green     #859900  operators, other keywords
         color: #777777;
         letter-spacing: 0.5px;
         margin-left: 3%;
+        text-transform: uppercase;
     }
 
     .desktop-footer .back-to-top {
         color: #777777;
         text-decoration: none;
         transition: color 0.2s ease;
+        text-transform: uppercase;
     }
 
     .desktop-footer .back-to-top:hover {
