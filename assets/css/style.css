@@ -951,6 +951,11 @@ green     #859900  operators, other keywords
     display: none;
 }
 
+/* Hide mobile brand on desktop */
+.mobile-brand {
+    display: none;
+}
+
 /* Simplified mobile header */
 @media screen and (max-width: 768px) {
 
@@ -977,15 +982,42 @@ green     #859900  operators, other keywords
         display: none !important;
     }
 
-    /* DG monogram */
-    .header .brand {
-        margin: 0;
+    /* Hide desktop brand on mobile */
+    .header > .brand {
+        display: none !important;
     }
 
-    .header .monogram {
-        width: 38px;
-        height: 38px;
-        font-size: 17px;
+    /* Mobile brand with academic degrees */
+    .mobile-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .mobile-brand .monogram {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        font-size: 19px;
+    }
+
+    .mobile-degrees {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.3;
+        color: #ffffff;
+    }
+
+    .mobile-degrees span {
+        background: transparent !important;
+        color: #ffffff !important;
+        white-space: nowrap;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        font-size: 10px;
     }
 
     /* Navigation */
@@ -1081,6 +1113,26 @@ green     #859900  operators, other keywords
     body {
         padding-bottom: 105px;
     }
+}
+
+/* Keep mobile brand transparent and consistent in dark mode */
+.dark .header .mobile-brand,
+.dark .header .mobile-degrees,
+.dark .header .mobile-degrees span {
+    background-color: transparent !important;
+}
+
+/* DG monogram */
+.dark .header .mobile-brand .monogram {
+    background-color: #14232e !important;
+    color: #ffffff !important;
+    border: 1px solid #d99a63 !important;
+}
+
+/* Degree text */
+.dark .header .mobile-degrees,
+.dark .header .mobile-degrees span {
+    color: #ffffff !important;
 }
 
 
