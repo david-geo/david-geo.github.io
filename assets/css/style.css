@@ -772,6 +772,59 @@ green     #859900  operators, other keywords
 
 .dark #title a:hover, .dark * #title a:hover { color: #4da3ff; }
 
+/* Resume icon circular pulse */
+.resume-link {
+    position: relative;
+    border-radius: 50%;
+    animation: resumePulse 2.5s ease-in-out 3;
+}
+
+@keyframes resumePulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.3);
+    }
+}
+
+/* Resume tooltip */
+.resume-link::after {
+    content: "Resume (PDF)";
+    position: absolute;
+    top: calc(100% + 5px);
+    right: 0;
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 7px 10px;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+}
+
+.resume-link:hover::after,
+.resume-link:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Keyboard accessibility */
+.resume-link:focus-visible {
+    outline: 2px solid #16a34a;
+    outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .resume-link {
+        animation: none;
+    }
+}
+
 /* ==============================
    TOP NAVIGATION
    ============================== */
