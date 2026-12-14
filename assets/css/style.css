@@ -994,6 +994,31 @@ green     #859900  operators, other keywords
         gap: 12px;
     }
 
+    .mobile-brand-link {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        flex-shrink: 0;
+        cursor: pointer;
+        position: relative;
+        z-index: 2;
+        pointer-events: auto;
+    }
+
+    .mobile-brand-link .monogram {
+        cursor: pointer;
+        pointer-events: auto;
+    }
+
+    .mobile-brand-link:hover .monogram {
+    border-color: #ffffff;
+    }
+
+    .mobile-brand-link:focus-visible {
+        outline: 2px solid #d99a63;
+        outline-offset: 4px;
+    }
+
     .mobile-brand .monogram {
         width: 48px;
         height: 48px;
