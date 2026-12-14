@@ -1160,5 +1160,13 @@ green     #859900  operators, other keywords
     color: #ffffff !important;
 }
 
+@media screen and (max-width: 768px) {
+    .header .mobile-brand .monogram {
+        color: #ffffff !important;
+        background-color: #14232e !important;
+        border: 1px solid #d99a63 !important;
+    }
+}
+
 
 /*# sourceMappingURL=style.css.map */
