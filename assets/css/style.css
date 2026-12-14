@@ -1168,5 +1168,54 @@ green     #859900  operators, other keywords
     }
 }
 
+/* Desktop-only footer */
+.desktop-footer {
+    display: none;
+}
+
+@media screen and (min-width: 769px) {
+    .desktop-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 60px 90px 25px 310px;
+        padding-top: 18px;
+        position: relative;
+        font-size: 12px;
+    }
+
+    /* Short separator line */
+    .desktop-footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 3%;
+        width: 97%;
+        height: 1px;
+        background-color: #d6d6d6;
+    }
+
+    .desktop-footer .footer-text {
+        color: #777777;
+        letter-spacing: 0.5px;
+        margin-left: 3%;
+    }
+
+    .desktop-footer .back-to-top {
+        color: #777777;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+    .desktop-footer .back-to-top:hover {
+        color: #d99a63;
+    }
+
+    .desktop-footer .back-to-top span {
+        font-size: 16px;
+        margin-left: 5px;
+    }
+}
+
 
 /*# sourceMappingURL=style.css.map */
