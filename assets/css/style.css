@@ -36,7 +36,7 @@
 .icon-rocket:before { content: '\f135'; }
 
 /* '' */
-.icon-mail-alt:before { content: '\f0e0'; }
+.icon-file-pdf:before { content: '\f1c1'; }
 
 /* '' */
 .icon-mail-squared:before { content: '\f199'; }
@@ -789,7 +789,7 @@ green     #859900  operators, other keywords
 }
 
 /* Resume tooltip */
-.resume-link::after {
+/* .resume-link::after {
     content: "Resume (PDF)";
     position: absolute;
     top: calc(100% + 5px);
@@ -810,7 +810,7 @@ green     #859900  operators, other keywords
 .resume-link:focus-visible::after {
     opacity: 1;
     visibility: visible;
-}
+} */
 
 /* Keyboard accessibility */
 .resume-link:focus-visible {
@@ -1045,6 +1045,7 @@ green     #859900  operators, other keywords
         display: flex;
         align-items: center;
         gap: 12px;
+        width: 100%;
     }
 
     .mobile-brand-link {
@@ -1096,6 +1097,23 @@ green     #859900  operators, other keywords
         text-transform: uppercase;
         letter-spacing: 0.8px;
         font-size: 10px;
+    }
+
+    .mobile-brand .resume-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    flex-shrink: 0;
+    color: #ffffff;
+    font-size: 22px;
+    text-decoration: none;
+    padding: 8px;
+    transition: color 0.2s ease;
+    }
+
+    .mobile-brand .resume-link:hover {
+        color: #d99a63;
     }
 
     /* Navigation */
@@ -1219,6 +1237,17 @@ green     #859900  operators, other keywords
         background-color: #14232e !important;
         border: 1px solid #d99a63 !important;
     }
+}
+
+/* Keep mobile résumé icon consistent in dark mode */
+.dark .header .mobile-brand .resume-link,
+.dark .header .mobile-brand .resume-link i {
+    background-color: transparent !important;
+    color: #ffffff !important;
+}
+
+.dark .header .mobile-brand .resume-link:hover {
+    color: #d99a63 !important;
 }
 
 /* Desktop-only footer */
