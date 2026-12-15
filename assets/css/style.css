@@ -423,6 +423,21 @@ main .about { display: flex; height: 100vh; padding-bottom: 15vh; min-width: 220
         max-width: 285px;
         overflow-y: auto;
     }
+
+    .header nav .resume-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 19px;
+    text-decoration: none;
+    margin-left: 8px;
+    transition: color 0.2s ease;
+    }
+
+    .header nav .resume-link:hover {
+        color: #d99a63;
+    }
 }
 
 main .about h2 { font-size: 22px; margin-top: 25px; margin-bottom: 0; color: #222222; font-weight: normal; }
@@ -1138,6 +1153,10 @@ green     #859900  operators, other keywords
         font-size: 12px;
     }
 
+    .header nav .resume-link {
+    display: none;
+    }
+
     /* Keep content below the two-row header */
     body {
         padding-top: 105px !important;
@@ -1247,6 +1266,17 @@ green     #859900  operators, other keywords
 }
 
 .dark .header .mobile-brand .resume-link:hover {
+    color: #d99a63 !important;
+}
+
+/* Keep résumé icons consistent in dark mode */
+.dark .header .resume-link,
+.dark .header .resume-link i {
+    background-color: transparent !important;
+    color: #ffffff !important;
+}
+
+.dark .header .resume-link:hover {
     color: #d99a63 !important;
 }
 
