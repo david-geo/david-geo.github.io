@@ -576,8 +576,11 @@ html {
     color: #d99a63 !important;
 }
 
-.header .monogram {
+/* Desktop DG monogram hover */
+.header > .brand:hover .monogram {
+    color: #a34d19;
     border-color: #d99a63;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .post-container { padding-left: 30px; }
@@ -1277,6 +1280,32 @@ green     #859900  operators, other keywords
 }
 
 .dark .header .resume-link:hover {
+    color: #d99a63 !important;
+}
+
+/* =================================
+   ICON AND NAVIGATION HOVER COLORS
+================================= */
+
+/* Light mode */
+.header nav a:hover,
+.about a:hover i,
+.about .social a:hover i {
+    color: #d99a63 !important;
+    transition: color 0.2s ease;
+}
+
+/* Dark mode */
+.dark .header nav a:hover,
+.dark .about a:hover i,
+.dark .about .social a:hover i {
+    color: #d99a63 !important;
+    transition: color 0.2s ease;
+}
+
+/* Keep résumé icon hover consistent */
+.header .resume-link:hover,
+.header .resume-link:hover i {
     color: #d99a63 !important;
 }
 
