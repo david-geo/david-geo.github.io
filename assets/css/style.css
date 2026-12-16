@@ -442,7 +442,18 @@ main .about { display: flex; height: 100vh; padding-bottom: 15vh; min-width: 220
 
 main .about h2 { font-size: 22px; margin-top: 25px; margin-bottom: 0; color: #222222; font-weight: normal; }
 
-main .about .tagline { font-size: 20px; margin-top: 5px; color: #767676; white-space: pre-wrap; line-height: normal; }
+/* main .about .tagline { font-size: 20px; margin-top: 5px; color: #767676; white-space: pre-wrap; line-height: normal; } */
+
+main .about .tagline {
+    font-size: 16px;
+    font-weight: 500;
+    font-style: italic;
+    margin-top: 6px;
+    color: #777777;
+    white-space: normal;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+}
 
 main .about img { max-width: 150px; }
 
@@ -996,15 +1007,26 @@ green     #859900  operators, other keywords
     text-align: center;
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    align-items: center;
+    gap: 8px;
     font-size: 11px;
     color: #777;
+}
+
+.updated-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    white-space: nowrap;
 }
 
 .last-updated span {
     text-transform: uppercase;
     letter-spacing: 0.8px;
     font-size: 9px;
+    font-weight: 600;
+    color: inherit;
 }
 
 .last-updated time {
@@ -1013,7 +1035,16 @@ green     #859900  operators, other keywords
     color: inherit;
 }
 
+.last-updated .copyright {
+    font-size: 11px;
+    font-weight: 400;
+}
+
 .dark .last-updated {
+    color: #b8c2ca;
+}
+
+.dark main .about .tagline {
     color: #b8c2ca;
 }
 
