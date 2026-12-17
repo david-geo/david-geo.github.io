@@ -491,13 +491,28 @@ main .about img { max-width: 150px; }
 
 .post-link { text-decoration: none; }
 
-.post-title { line-height: 1.2em; font-size: 28px; margin-bottom: 10px; }
+.post-title { line-height: 1.4em; font-size: 24px; margin-bottom: 10px;}
+
+.post-title-main { font-family: "Merriweather", sans-serif; font-weight: 300; color: #222; line-height: 1.3em; font-size: 28px; margin-top: 5px; margin-bottom: 10px;}
+
+.intro-label {
+    font-family: sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: #93a4b8;
+    margin-bottom: 0.7rem;
+}
+
+.dark .intro-label {
+    color: #a8b8ca;
+}
 
 .intro-text {
     margin-top: 1rem;
 }
 
-.posts, .post-container { list-style-type: none; margin: 45px 30px; }
+.posts, .post-container { list-style-type: none; margin: 25px 30px 45px; }
 
 @media screen and (max-width: 480px) { .posts, .post-container { margin-left: 20px; margin-right: 20px; } }
 
