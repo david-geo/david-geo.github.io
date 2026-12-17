@@ -1021,6 +1021,12 @@ green     #859900  operators, other keywords
     flex-shrink: 0;
 }
 
+.dark-mode-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 .sidebar-resume {
     display: inline-flex;
     align-items: center;
