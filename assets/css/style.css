@@ -1219,15 +1219,17 @@ green     #859900  operators, other keywords
 
     /* Navigation */
     .header nav {
-        display: flex;
-        width: 100%;
-        flex-wrap: nowrap;
-        justify-content: flex-start;
-        gap: 22px;
-        overflow-x: auto;
-        white-space: nowrap;
-        padding: 5px 0;
-        scrollbar-width: none;
+    display: flex;
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 5px 0;
+    scrollbar-width: none;
     }
 
     .header nav::-webkit-scrollbar {
@@ -1235,8 +1237,9 @@ green     #859900  operators, other keywords
     }
 
     .header nav a {
-        flex-shrink: 0;
-        font-size: 12px;
+    flex: 0 1 auto;
+    font-size: 12px;
+    text-align: center;
     }
 
     .header nav .resume-link {
