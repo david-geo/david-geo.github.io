@@ -46,72 +46,72 @@
     <!-- End goatcounter tag -->
 </head>
   <body>
-  <header class="header">
-      <!-- Desktop brand -->
-      <a href="https://david-geo.github.io/" class="brand">
-          <span class="monogram">DG</span>
-      </a>
-
-      <!-- Mobile brand with academic degrees -->
-      <div class="mobile-brand">
-          <a href="https://david-geo.github.io/" class="mobile-brand-link">
+    <header class="header">
+        <!-- Desktop brand -->
+        <a href="https://david-geo.github.io/" class="brand">
             <span class="monogram">DG</span>
-          </a>
-          <div class="mobile-degrees">
-              <span>B.S. Aerospace Engineering</span>
-              <span>B.S. Mechanical Engineering</span>
-          </div>
-          <a href="assets/David_Georgiev_Resume.pdf"
-          target="_blank"
-          rel="noopener"
-          aria-label="View Resume (PDF)"
-          class="resume-link"
-          data-goatcounter-click="resume-open">
-          <i class="icon-file-pdf" aria-hidden="true"></i>
-          </a>
-      </div>
-      <img
-      src="assets/cwru-white.png"
-      alt="Case Western Reserve University"
-      class="cwru-logo"
-      >
-      <div class="header-stats">
+        </a>
 
-          <div class="stat">
-              <span class="stat-number">63</span>
-              <span class="stat-label">Earned Credits</span>
-          </div>
-
-          <div class="stat">
-              <span class="stat-number">4.00 / 4.00</span>
-              <span class="stat-label">Cumulative GPA</span>
-          </div>
-
-          <div class="stat">
-              <span class="stat-number">May 2029</span>
-              <span class="stat-label">Expected Date</span>
-          </div>
-
-      </div>
-
-      <nav>
-          <a href="#home">Home</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>          
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <!-- Desktop Resume link -->
-          <a href="assets/David_Georgiev_Resume.pdf"
+        <!-- Mobile brand with academic degrees -->
+        <div class="mobile-brand">
+            <a href="https://david-geo.github.io/" class="mobile-brand-link">
+              <span class="monogram">DG</span>
+            </a>
+            <div class="mobile-degrees">
+                <span>B.S. Aerospace Engineering</span>
+                <span>B.S. Mechanical Engineering</span>
+            </div>
+            <a href="assets/David_Georgiev_Resume.pdf"
             target="_blank"
             rel="noopener"
             aria-label="View Resume (PDF)"
             class="resume-link"
             data-goatcounter-click="resume-open">
             <i class="icon-file-pdf" aria-hidden="true"></i>
-          </a>
-      </nav>
+            </a>
+        </div>
+        <img
+        src="assets/cwru-white.png"
+        alt="Case Western Reserve University"
+        class="cwru-logo"
+        >
+        <div class="header-stats">
 
-  </header>
+            <div class="stat">
+                <span class="stat-number">63</span>
+                <span class="stat-label">Earned Credits</span>
+            </div>
+
+            <div class="stat">
+                <span class="stat-number">4.00 / 4.00</span>
+                <span class="stat-label">Cumulative GPA</span>
+            </div>
+
+            <div class="stat">
+                <span class="stat-number">May 2029</span>
+                <span class="stat-label">Expected Date</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>          
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <!-- Desktop Resume link -->
+            <a href="assets/David_Georgiev_Resume.pdf"
+              target="_blank"
+              rel="noopener"
+              aria-label="View Resume (PDF)"
+              class="resume-link"
+              data-goatcounter-click="resume-open">
+              <i class="icon-file-pdf" aria-hidden="true"></i>
+            </a>
+        </nav>
+
+    </header>
     <main class="container">
       <section class="about">
         <img src="assets/portfolio.webp" alt="David Georgiev" width="150" height="150">
@@ -382,10 +382,16 @@
       </div>
     </footer>
     <footer class="desktop-footer">
-    <span class="footer-text">// Engineering Portfolio · Propulsion · Materials · Experimental Engineering</span>
-    <a href="#home" class="back-to-top">
-        Back to Top <span aria-hidden="true">▲</span>
-    </a>
-</footer>
+      <span class="footer-text">// Engineering Portfolio · Propulsion · Materials · Experimental Engineering</span>
+      <a href="#home" class="back-to-top">
+          Back to Top <span aria-hidden="true">▲</span>
+      </a>
+    </footer>
+    <script>
+      if (window.location.hash) {
+          history.replaceState(null, null, window.location.pathname);
+          window.scrollTo(0, 0);
+      }
+    </script>
   </body>
 </html>
