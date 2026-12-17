@@ -1227,9 +1227,17 @@ green     #859900  operators, other keywords
     gap: 8px;
 
     overflow-x: auto;
+    overflow-y: hidden;
     white-space: nowrap;
     padding: 5px 0;
+
     scrollbar-width: none;
+    touch-action: pan-x;
+    overscroll-behavior-y: none;
+    }
+
+    .header {
+    overscroll-behavior: none;
     }
 
     .header nav::-webkit-scrollbar {
