@@ -397,10 +397,17 @@
     </a>
   </footer>
   <script>
-    if (window.location.hash) {
-      history.replaceState(null, null, window.location.pathname);
-      window.scrollTo(0, 0);
-    }
+      if (window.location.hash) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+
+          if ("scrollRestoration" in history) {
+              history.scrollRestoration = "manual";
+          }
+
+          window.addEventListener("load", function () {
+              window.scrollTo(0, 0);
+          });
+      }
   </script>
 </body>
 
