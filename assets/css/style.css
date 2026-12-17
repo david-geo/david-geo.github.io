@@ -1006,6 +1006,54 @@ green     #859900  operators, other keywords
     flex-shrink: 0;
 }
 
+.sidebar-resume {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    margin-top: 18px;
+    padding: 9px 18px;
+
+    border: 1px solid #a34d19;
+    border-radius: 4px;
+
+    color: #000000;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+
+    text-decoration: none;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.sidebar-resume:hover {
+    background-color: #d99a63;
+    color: #ffffff;
+    border-color: #a34d19;
+}
+
+/* .sidebar-resume span {
+    color: #a34d19;
+    font-size: 14px;
+} */
+
+.dark .sidebar-resume {
+    color: #ffffff;
+    border-color: #a34d19;
+}
+
+.dark .sidebar-resume:hover {
+    background-color: #d99a63;
+    color: #000000;
+}
+
+/* .dark .sidebar-resume span {
+    color: #d99a63;
+} */
+
 .last-updated {
     margin-top: 25px;
     text-align: center;
@@ -1019,7 +1067,7 @@ green     #859900  operators, other keywords
 
 .updated-info {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: center;
     gap: 5px;
     white-space: nowrap;
@@ -1034,7 +1082,7 @@ green     #859900  operators, other keywords
 }
 
 .last-updated time {
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     color: inherit;
 }
