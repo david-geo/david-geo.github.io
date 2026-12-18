@@ -1289,7 +1289,7 @@ green     #859900  operators, other keywords
         align-items: center;
         justify-content: space-around;
         gap: 12px;
-        padding: 12px 15px;
+        padding: 10px 16px;
 
         background-color: #14232e !important;
         border-top: 2px solid #a34d19;
