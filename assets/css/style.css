@@ -904,29 +904,9 @@ green     #859900  operators, other keywords
     z-index: 1000;
 }
 
-/* Small tooltip arrow */
-.recomm-link::before {
-    content: "";
-    position: absolute;
-    top: calc(100% + 4px);
-    right: 0;
-    left: auto;
-
-    border: 5px solid transparent;
-    border-bottom-color: #14232e;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.2s ease, visibility 0.2s ease;
-    z-index: 1000;
-}
-
 /* Show on hover and keyboard focus */
 .recomm-link:hover::after,
-.recomm-link:hover::before,
-.recomm-link:focus-visible::after,
-.recomm-link:focus-visible::before {
+.recomm-link:focus-visible::after {
     opacity: 1;
     visibility: visible;
 }
