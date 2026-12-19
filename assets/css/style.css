@@ -467,7 +467,7 @@ main .about img { max-width: 150px; }
 
 #title a { text-decoration: none; }
 
-.social { list-style-type: none; padding: 0; margin-top: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+.social { list-style-type: none; padding: 0; margin-top: 0; margin-bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; }
 
 .social a { display: block; margin-bottom: .5em; }
 
