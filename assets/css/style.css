@@ -440,7 +440,14 @@ main .about { display: flex; height: 100vh; padding-bottom: 15vh; min-width: 220
     }
 }
 
-main .about h2 { font-size: 22px; margin-top: 25px; margin-bottom: 0; color: #222222; font-weight: normal; }
+main .about h1 { 
+    margin-top: 0.67em; 
+    margin-bottom: 0; 
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
 
 /* main .about .tagline { font-size: 20px; margin-top: 5px; color: #767676; white-space: pre-wrap; line-height: normal; } */
 
@@ -449,6 +456,7 @@ main .about .tagline {
     font-weight: 500;
     font-style: italic;
     margin-top: 6px;
+    margin-bottom: 20px;
     color: #777777;
     white-space: normal;
     line-height: 1.5;
