@@ -976,6 +976,105 @@ green     #859900  operators, other keywords
     visibility: visible;
 }
 
+.dark .credly-link::after {
+    background-color: #253746;
+    color: #ffffff;
+}
+
+.dark .credly-link::before {
+    border-top-color: #253746;
+}
+
+/* LinkedIn Tooltip */
+.linkedin-link {
+    position: relative;
+}
+
+.linkedin-link::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: calc(100% + 6px);
+    right: auto;
+    left: 0;
+
+    padding: 3px 5px;
+    border-radius: 2px;
+    background-color: #14232e;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.2;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    z-index: 1000;
+}
+
+.linkedin-link:hover::after,
+.linkedin-link:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dark .linkedin-link::after {
+    background-color: #253746;
+    color: #ffffff;
+}
+
+.dark .linkedin-link::before {
+    border-top-color: #253746;
+}
+
+/* Email Tooltip */
+.email-link {
+    position: relative;
+}
+
+.email-link::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: calc(100% + 6px);
+    right: auto;
+    left: 0;
+
+    padding: 3px 5px;
+    border-radius: 2px;
+    background-color: #14232e;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.2;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    z-index: 1000;
+}
+
+.email-link:hover::after,
+.email-link:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dark .email-link::after {
+    background-color: #253746;
+    color: #ffffff;
+}
+
+.dark .email-link::before {
+    border-top-color: #253746;
+}
+
 /* ==============================
    TOP NAVIGATION
    ============================== */
