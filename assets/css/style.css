@@ -850,6 +850,132 @@ green     #859900  operators, other keywords
     }
 }
 
+/* Recommmendation tooltip */
+/* .recomm-link::after {
+    content: "Recomm (PDF)";
+    position: absolute;
+    top: calc(100% + 5px);
+    right: 0;
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 7px 10px;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+}
+
+.recomm-link:hover::after,
+.recomm-link:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+} */
+
+/* Recommendation Letter Tooltip */
+.recomm-link {
+    position: relative;
+}
+
+.recomm-link::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    left: auto;
+
+    padding: 3px 5px;
+    border-radius: 2px;
+    background-color: #14232e;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.2;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    z-index: 1000;
+}
+
+/* Small tooltip arrow */
+.recomm-link::before {
+    content: "";
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    left: auto;
+
+    border: 5px solid transparent;
+    border-bottom-color: #14232e;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    z-index: 1000;
+}
+
+/* Show on hover and keyboard focus */
+.recomm-link:hover::after,
+.recomm-link:hover::before,
+.recomm-link:focus-visible::after,
+.recomm-link:focus-visible::before {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dark .recomm-link::after {
+    background-color: #253746;
+    color: #ffffff;
+}
+
+.dark .recomm-link::before {
+    border-top-color: #253746;
+}
+
+/* Credly Tooltip */
+.credly-link {
+    position: relative;
+}
+
+.credly-link::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    left: auto;
+
+    padding: 3px 5px;
+    border-radius: 2px;
+    background-color: #14232e;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.2;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    z-index: 1000;
+}
+
+.credly-link:hover::after,
+.credly-link:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+}
+
 /* ==============================
    TOP NAVIGATION
    ============================== */
