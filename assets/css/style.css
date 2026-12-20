@@ -1524,6 +1524,177 @@ green     #859900  operators, other keywords
     background-color: transparent;
 }
 
+/* Certifications cards */
+#certifications > li:not(.posts-labelgroup) {
+    margin-bottom: 16px;
+}
+
+#certifications .certification-card {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 20px;
+    padding: 26px 28px;
+    background-color: #ffffff;
+    border: 1px solid #d6dadd;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Date column */
+#certifications .certification-date {
+    padding-top: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Certification details */
+#certifications .certification-content h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1.35;
+    color: #14232e;
+    background-color: transparent;
+}
+
+#certifications .certification-content h4 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Verification link */
+#certifications .certification-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #285d7a;
+    text-decoration: none;
+    border-bottom: 1px solid #c5d2d9;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#certifications .certification-link:hover {
+    color: #a34d19;
+    border-color: #a34d19;
+}
+
+/* Hover */
+#certifications .certification-card:hover {
+    border-color: #b8c2ca;
+    box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
+}
+
+/* Dark mode */
+.dark #certifications .certification-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #certifications .certification-date {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+.dark #certifications .certification-content h3 {
+    color: #e5eaf0;
+    background-color: transparent;
+}
+
+.dark #certifications .certification-content h4 {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+.dark #certifications .certification-content a {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+.dark #certifications .certification-link {
+    color: #a8c9df;
+    border-color: #526575;
+}
+
+.dark #certifications .certification-link:hover {
+    color: #d99a63;
+    border-color: #d99a63;
+}
+
+.dark #certifications .certification-card:hover {
+    border-color: #a34d19;
+}
+
+/* Dark mode — Certifications */
+.dark #certifications .certification-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #certifications .certification-content {
+    background-color: transparent;
+}
+
+.dark #certifications .certification-content h3,
+.dark #certifications .certification-content h4,
+.dark #certifications .certification-content a {
+    background-color: transparent;
+}
+
+/* Certification link arrow */
+#certifications .certification-link span {
+    color: inherit;
+    background-color: transparent;
+    transition: color 0.2s ease;
+}
+
+/* Dark mode */
+.dark #certifications .certification-link span {
+    color: inherit;
+    background-color: transparent;
+}
+
+/* Hover */
+#certifications .certification-link:hover span,
+.dark #certifications .certification-link:hover span {
+    color: inherit;
+    background-color: transparent;
+}
+
+.dark #certifications .certification-date {
+    background-color: transparent;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    #certifications .certification-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    #certifications .certification-date {
+        font-size: 12px;
+        padding-top: 0;
+    }
+
+    #certifications .certification-content h3 {
+        font-size: 18px;
+    }
+
+    #certifications .certification-content h4 {
+        font-size: 14px;
+    }
+}
+
 /* Mobile */
 @media screen and (max-width: 600px) {
     #skills > li:not(.posts-labelgroup) {
