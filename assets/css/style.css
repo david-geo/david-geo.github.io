@@ -1531,7 +1531,7 @@ green     #859900  operators, other keywords
 
 #certifications .certification-card {
     display: grid;
-    grid-template-columns: 210px minmax(0, 1fr);
+    grid-template-columns: 160px minmax(0, 1fr);
     gap: 20px;
     padding: 26px 28px;
     background-color: #ffffff;
@@ -1671,6 +1671,128 @@ green     #859900  operators, other keywords
 
 .dark #certifications .certification-date {
     background-color: transparent;
+}
+
+/* Leadership cards */
+#leadership > li:not(.posts-labelgroup) {
+    margin-bottom: 16px;
+}
+
+#leadership .leadership-card {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 20px;
+    padding: 26px 28px;
+    background-color: #ffffff;
+    border: 1px solid #d6dadd;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Date column */
+#leadership .leadership-date {
+    padding-top: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Leadership details */
+#leadership .leadership-content {
+    background-color: transparent;
+}
+
+#leadership .leadership-content h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1.35;
+    color: #14232e;
+    background-color: transparent;
+}
+
+#leadership .leadership-content h4 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+#leadership .leadership-content p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #14232e;
+    background-color: transparent;
+}
+
+/* Hover */
+#leadership .leadership-card:hover {
+    border-color: #b8c2ca;
+    box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
+}
+
+/* Dark mode */
+.dark #leadership .leadership-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #leadership .leadership-date {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+.dark #leadership .leadership-content,
+.dark #leadership .leadership-content h3,
+.dark #leadership .leadership-content h4,
+.dark #leadership .leadership-content p {
+    background-color: transparent;
+}
+
+.dark #leadership .leadership-content h3 {
+    color: #e5eaf0;
+}
+
+.dark #leadership .leadership-content h4 {
+    color: #b8c2ca;
+}
+
+.dark #leadership .leadership-content p {
+    color: #b8c2ca;
+}
+
+.dark #leadership .leadership-card:hover {
+    border-color: #a34d19;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    #leadership .leadership-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    #leadership .leadership-date {
+        padding-top: 0;
+        font-size: 12px;
+    }
+
+    #leadership .leadership-content h3 {
+        font-size: 18px;
+    }
+
+    #leadership .leadership-content h4 {
+        font-size: 14px;
+    }
+
+    #leadership .leadership-content p {
+        font-size: 13px;
+    }
 }
 
 /* Mobile */
