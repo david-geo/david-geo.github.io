@@ -1458,6 +1458,94 @@ green     #859900  operators, other keywords
     }
 }
 
+/* Skills cards */
+#skills {
+    list-style: none;
+}
+
+#skills > li:not(.posts-labelgroup) {
+    margin-bottom: 18px;
+}
+
+#skills .skill-card {
+    padding: 22px 24px;
+    background-color: #ffffff;
+    border: 1px solid #d6dadd;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#skills .skill-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    color: #14232e;
+}
+
+#skills .skill-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #5b6670;
+}
+
+/* Subtle hover */
+#skills .skill-card:hover {
+    border-color: #b8c2ca;
+    box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
+}
+
+
+/* Dark mode — Skills cards */
+.dark #skills .skill-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #skills .skill-card h3 {
+    color: #e5eaf0;
+}
+
+.dark #skills .skill-card p {
+    color: #b8c2ca;
+}
+
+.dark #skills .skill-card:hover {
+    border-color: #a34d19;
+}
+
+.dark #skills .skill-card p {
+    background-color: transparent;
+}
+
+.dark #skills .skill-card h3 {
+    color: #e5eaf0;
+    background-color: transparent;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    #skills > li:not(.posts-labelgroup) {
+        margin-bottom: 14px;
+    }
+
+    #skills .skill-card {
+        padding: 18px 20px;
+        border-radius: 6px;
+    }
+
+    #skills .skill-card h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    #skills .skill-card p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+}
+
 @media screen and (max-width: 768px) {
 
     .mobile-footer {
