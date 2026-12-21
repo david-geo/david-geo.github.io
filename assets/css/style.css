@@ -1458,6 +1458,205 @@ green     #859900  operators, other keywords
     }
 }
 
+/* Experience cards */
+#experience > li:not(.posts-labelgroup) {
+    margin-bottom: 16px;
+}
+
+#experience .experience-card {
+    padding: 24px 26px;
+    background-color: #ffffff;
+    border: 1px solid #d6dadd;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Organization and dates */
+#experience .experience-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: transparent;
+}
+
+#experience .experience-header .post-title {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1.35;
+    color: #14232e;
+    background-color: transparent;
+}
+
+#experience .experience-date {
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Role */
+#experience .experience-role {
+    margin: 10px 0 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Divider */
+#experience .experience-divider {
+    border: 0;
+    height: 1px;
+    margin: 20px 0 16px;
+    background-color: #d6dadd;
+}
+
+/* Expandable details */
+#experience .experience-details {
+    background-color: transparent;
+}
+
+#experience .experience-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    list-style: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: #285d7a;
+    background-color: transparent;
+}
+
+#experience .experience-details summary::-webkit-details-marker {
+    display: none;
+}
+
+#experience .details-label,
+#experience .details-arrow {
+    background-color: transparent;
+}
+
+#experience .details-arrow {
+    font-size: 18px;
+    color: inherit;
+    transition: transform 0.2s ease;
+}
+
+#experience .experience-details[open] .details-arrow {
+    transform: rotate(180deg);
+}
+
+#experience .experience-details summary:hover {
+    color: #a34d19;
+}
+
+/* Expanded description */
+#experience .experience-description {
+    margin-top: 16px;
+    background-color: transparent;
+}
+
+#experience .experience-description ul {
+    margin: 0;
+    padding-left: 20px;
+    background-color: transparent;
+}
+
+#experience .experience-description li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Hover */
+#experience .experience-card:hover {
+    border-color: #b8c2ca;
+    box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
+}
+
+/* Dark mode */
+.dark #experience .experience-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #experience .experience-header,
+.dark #experience .experience-header .post-title,
+.dark #experience .experience-date,
+.dark #experience .experience-role,
+.dark #experience .experience-divider,
+.dark #experience .experience-details,
+.dark #experience .experience-details summary,
+.dark #experience .details-label,
+.dark #experience .details-arrow,
+.dark #experience .experience-description,
+.dark #experience .experience-description ul,
+.dark #experience .experience-description li {
+    background-color: transparent;
+}
+
+.dark #experience .experience-header .post-title {
+    color: #e5eaf0;
+}
+
+.dark #experience .experience-date,
+.dark #experience .experience-role,
+.dark #experience .experience-description li {
+    color: #b8c2ca;
+}
+
+.dark #experience .experience-divider {
+    background-color: #3a4650;
+}
+
+.dark #experience .experience-details summary {
+    color: #a8c9df;
+}
+
+.dark #experience .experience-details summary:hover {
+    color: #d99a63;
+}
+
+.dark #experience .experience-card:hover {
+    border-color: #a34d19;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    #experience .experience-card {
+        padding: 20px;
+    }
+
+    #experience .experience-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    #experience .experience-header .post-title {
+        font-size: 18px;
+    }
+
+    #experience .experience-date {
+        font-size: 12px;
+    }
+
+    #experience .experience-role {
+        font-size: 14px;
+    }
+
+    #experience .experience-description li {
+        font-size: 13px;
+    }
+}
+
 /* Education cards */
 #education > li:not(.posts-labelgroup) {
     margin-bottom: 16px;
