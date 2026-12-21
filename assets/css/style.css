@@ -2297,6 +2297,19 @@ green     #859900  operators, other keywords
     background-color: transparent;
 }
 
+/* Project PDF link */
+#projects .certification-link,
+#projects .certification-link span {
+    background-color: transparent;
+}
+
+/* Dark mode */
+.dark #projects .project-content a,
+.dark #projects .project-content a span,
+.dark #projects .project-description a {
+    background-color: transparent;
+}
+
 /* =========================
    MOBILE
    ========================= */
