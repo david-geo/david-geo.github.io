@@ -2185,6 +2185,34 @@ green     #859900  operators, other keywords
     border-color: #a34d19;
 }
 
+/* Project details link */
+#projects .project-details summary {
+    color: #285d7a;
+    transition: color 0.2s ease;
+}
+
+#projects .project-details summary:hover {
+    color: #a34d19;
+}
+
+/* Dark mode */
+.dark #projects .project-details summary {
+    color: #a8c9df;
+    background-color: transparent;
+}
+
+.dark #projects .project-details summary:hover {
+    color: #d99a63;
+}
+
+/* Label and arrow */
+#projects .project-details .details-label,
+#projects .project-details .details-arrow {
+    color: inherit;
+    background-color: transparent;
+    transition: color 0.2s ease;
+}
+
 /* Verification and project report links */
 #certifications .certification-link,
 #projects .certification-link {
