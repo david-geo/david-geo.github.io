@@ -1892,6 +1892,34 @@ green     #859900  operators, other keywords
     border-color: #a34d19;
 }
 
+/* Education details link */
+#education .education-details summary {
+    color: #285d7a;
+    transition: color 0.2s ease;
+}
+
+#education .education-details summary:hover {
+    color: #a34d19;
+}
+
+/* Dark mode */
+.dark #education .education-details summary {
+    color: #a8c9df;
+    background-color: transparent;
+}
+
+.dark #education .education-details summary:hover {
+    color: #d99a63;
+}
+
+/* Label and arrow */
+#education .education-details .details-label,
+#education .education-details .details-arrow {
+    color: inherit;
+    background-color: transparent;
+    transition: color 0.2s ease;
+}
+
 /* Mobile */
 @media screen and (max-width: 600px) {
     #education .education-card {
