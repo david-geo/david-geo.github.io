@@ -1878,13 +1878,341 @@ green     #859900  operators, other keywords
     }
 }
 
+/* =========================
+   ENGINEERING PROJECTS
+   ========================= */
+
+#projects > li:not(.posts-labelgroup) {
+    margin-bottom: 16px;
+}
+
+#projects .project-card {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 20px;
+
+    padding: 26px 28px;
+
+    background-color: #ffffff;
+    border: 1px solid #d6dadd;
+    border-radius: 8px;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Date and image column */
+#projects .project-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    background-color: transparent;
+}
+
+#projects .project-date {
+    padding-top: 4px;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b6670;
+
+    background-color: transparent;
+}
+
+#projects .project-date i {
+    color: #a34d19;
+    background-color: transparent;
+}
+
+#projects .project-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+
+    border-radius: 6px;
+    border: 1px solid #d6dadd;
+    background-color: transparent;
+}
+
+/* Project content */
+#projects .project-content {
+    min-width: 0;
+    background-color: transparent;
+}
+
+#projects .project-content h3 {
+    margin: 0 0 6px;
+
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1.35;
+
+    color: #14232e;
+    background-color: transparent;
+}
+
+#projects .project-role {
+    margin: 0 0 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+    color: #5b6670;
+
+    background-color: transparent;
+}
+
+/* Divider */
+#projects .project-content hr {
+    margin: 20px 0 16px;
+
+    border: 0;
+    border-top: 1px solid #d6dadd;
+    background-color: transparent;
+}
+
+/* Expandable details */
+#projects .project-details {
+    background-color: transparent;
+}
+
+#projects .project-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    cursor: pointer;
+    list-style: none;
+
+    font-size: 13px;
+    font-weight: 600;
+    color: #285d7a;
+
+    background-color: transparent;
+}
+
+#projects .project-details summary::-webkit-details-marker {
+    display: none;
+}
+
+#projects .project-details summary:hover {
+    color: #a34d19;
+}
+
+#projects .details-label,
+#projects .details-arrow {
+    background-color: transparent;
+}
+
+#projects .details-arrow {
+    display: inline-block;
+    font-size: 16px;
+    line-height: 1;
+
+    transition: transform 0.2s ease;
+}
+
+#projects .project-details[open] .details-arrow {
+    transform: rotate(180deg);
+}
+
+/* Project description */
+#projects .project-description {
+    margin-top: 14px;
+    background-color: transparent;
+}
+
+#projects .project-description ul {
+    margin: 0;
+    padding-left: 20px;
+    background-color: transparent;
+}
+
+#projects .project-description li {
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5b6670;
+
+    background-color: transparent;
+}
+
+#projects .project-description li:last-child {
+    margin-bottom: 0;
+}
+
+/* Hover */
+#projects .project-card:hover {
+    border-color: #b8c2ca;
+    box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
+}
+
+/* =========================
+   DARK MODE
+   ========================= */
+
+.dark #projects .project-card {
+    background-color: #202e39;
+    border-color: #3a4650;
+}
+
+.dark #projects .project-visual,
+.dark #projects .project-content,
+.dark #projects .project-date,
+.dark #projects .project-image,
+.dark #projects .project-content h3,
+.dark #projects .project-role,
+.dark #projects .project-details,
+.dark #projects .project-details summary,
+.dark #projects .details-label,
+.dark #projects .details-arrow,
+.dark #projects .project-description,
+.dark #projects .project-description ul,
+.dark #projects .project-description li {
+    background-color: transparent;
+}
+
+.dark #projects .project-date,
+.dark #projects .project-role,
+.dark #projects .project-description li {
+    color: #b8c2ca;
+}
+
+.dark #projects .project-content h3 {
+    color: #e5eaf0;
+}
+
+.dark #projects .project-date i {
+    color: #d99a63;
+}
+
+.dark #projects .project-image {
+    border-color: #3a4650;
+}
+
+.dark #projects .project-content hr {
+    border-top-color: #3a4650;
+}
+
+.dark #projects .project-details summary {
+    color: #a8c9df;
+}
+
+.dark #projects .project-details summary:hover {
+    color: #d99a63;
+}
+
+.dark #projects .project-card:hover {
+    border-color: #a34d19;
+}
+
+/* Verification and project report links */
+#certifications .certification-link,
+#projects .certification-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #285d7a;
+
+    text-decoration: none;
+    border-bottom: 1px solid #c5d2d9;
+
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#certifications .certification-link:hover,
+#projects .certification-link:hover {
+    color: #a34d19;
+    border-color: #a34d19;
+}
+
+/* Dark mode */
+.dark #certifications .certification-link,
+.dark #projects .certification-link {
+    color: #a8c9df;
+    border-color: #526575;
+}
+
+.dark #certifications .certification-link:hover,
+.dark #projects .certification-link:hover {
+    color: #d99a63;
+    border-color: #d99a63;
+}
+
+/* Link arrow */
+#certifications .certification-link span,
+#projects .certification-link span {
+    color: inherit;
+    background-color: transparent;
+    transition: color 0.2s ease;
+}
+
+.dark #certifications .certification-link span,
+.dark #projects .certification-link span {
+    color: inherit;
+    background-color: transparent;
+}
+
+#certifications .certification-link:hover span,
+.dark #certifications .certification-link:hover span,
+#projects .certification-link:hover span,
+.dark #projects .certification-link:hover span {
+    color: inherit;
+    background-color: transparent;
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+    #projects .project-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #projects .project-visual {
+        gap: 10px;
+    }
+
+    #projects .project-image {
+        width: 100%;
+        max-width: 220px;
+        aspect-ratio: 1 / 1;
+    }
+
+    #projects .project-content h3 {
+        font-size: 18px;
+    }
+
+    #projects .project-role {
+        font-size: 14px;
+    }
+
+    #projects .project-description li {
+        font-size: 13px;
+    }
+}
+
 /* Skills cards */
 #skills {
     list-style: none;
 }
 
 #skills > li:not(.posts-labelgroup) {
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 
 #skills .skill-card {
