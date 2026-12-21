@@ -1515,6 +1515,33 @@ green     #859900  operators, other keywords
     background-color: #d6dadd;
 }
 
+/* Experience description */
+#experience .experience-description {
+    margin-top: 16px;
+
+    font-size: 14px;
+    line-height: 1.75;
+    font-weight: 400;
+
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Dark mode */
+.dark #experience .experience-description {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #experience .experience-description {
+        margin-top: 14px;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+}
+
 /* Expandable details */
 #experience .experience-details {
     background-color: transparent;
@@ -1553,6 +1580,23 @@ green     #859900  operators, other keywords
 
 #experience .experience-details summary:hover {
     color: #a34d19;
+}
+
+/* Dark mode */
+.dark #experience .experience-details summary {
+    color: #a8c9df;
+    background-color: transparent;
+}
+
+.dark #experience .experience-details summary:hover {
+    color: #d99a63;
+}
+
+/* Dark mode label and arrow */
+.dark #experience .experience-details .details-label,
+.dark #experience .experience-details .details-arrow {
+    color: inherit;
+    background-color: transparent;
 }
 
 /* Expanded description */
