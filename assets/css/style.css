@@ -2126,6 +2126,31 @@ green     #859900  operators, other keywords
     box-shadow: 0 2px 8px rgba(20, 35, 46, 0.04);
 }
 
+/* Project description */
+#projects .project-description {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.75;
+    font-weight: 400;
+    color: #5b6670;
+    background-color: transparent;
+}
+
+/* Dark mode */
+.dark #projects .project-description {
+    color: #b8c2ca;
+    background-color: transparent;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #projects .project-description {
+        margin-top: 14px;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+}
+
 /* =========================
    DARK MODE
    ========================= */
