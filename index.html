@@ -6,7 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300&family=Raleway:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <meta name="google-site-verification" content="uhkWWGVI8iaj38-lTmWqFnyANDSA7HuZCPpznslF48k">
   <!-- <title>David Georgiev</title> -->
@@ -150,6 +152,7 @@
         </p>
       </div>
       <script src="assets/js/darkmode.js"></script>
+      <script src="assets/js/script.js" defer></script>
     </section>
     <section class="content">
       <div class="posts" id="home">
@@ -299,76 +302,98 @@
 
         <!-- Case Western Reserve University -->
         <li>
-          <section class="education-card">
+          <section class="project-card">
+            <div class="project-visual">
+              <div class="project-date">Aug 2025 – May 2029 (Expected)</div>
+              <div class="education-progress" data-progress="40">
+                <svg class="progress-ring" viewBox="0 0 120 120">
+                  <!-- Background circle -->
+                  <circle class="progress-ring-bg" cx="60" cy="60" r="52" />
 
-            <div class="education-header">
-              <h3 class="post-title">Case Western Reserve University</h3>
-              <span class="education-date">
-                Aug 2025 – May 2029 (Expected)
-              </span>
+                  <!-- Animated progress circle -->
+                  <circle class="progress-ring-fill" cx="60" cy="60" r="52" />
+                </svg>
+
+                <div class="progress-content">
+                  <span class="progress-number">0</span>
+                  <span class="progress-percent">%</span>
+                  <span class="progress-label">Degree Progress</span>
+                </div>
+              </div>
             </div>
 
-            <p class="education-major">
-              Bachelor of Science in Engineering
-            </p>
-
-            <p class="education-degree">
-              Aerospace Engineering and Mechanical Engineering
-              <span>(Double Major)</span>
-            </p>
-
-            <hr class="education-divider">
-
-            <details class="education-details">
-              <summary>
-                <span class="details-label">View details</span>
-                <span class="details-arrow" aria-hidden="true">⌄</span>
-              </summary>
-
-              <div class="education-description">
-                <ul style="list-style-type:square;">
-                  <li>GPA: 4.0 / 4.0</li>
-                  <li>Awards and Honors: Dean’s High Honors List — multiple semesters</li>
-                  <li>Relevant Coursework: Dynamics, Thermodynamics, Fluid Mechanics, Chemistry of Materials, Statics
-                    and Strength of Materials, Computers in Mechanical Engineering, Mechanical Manufacturing</li>
-                </ul>
+            <div class="project-content">
+              <h3 class="project-title">Case Western Reserve University</h3>
+              <p class="project-role">Bachelor of Science in Engineering</p>
+              <div class="project-description">
+                Aerospace Engineering and Mechanical Engineering (Double Major)
               </div>
-            </details>
 
+              <hr>
+
+              <details class="project-details">
+                <summary>
+                  <span class="details-label">View details</span>
+                  <span class="details-arrow" aria-hidden="true">⌄</span>
+                </summary>
+                <div class="project-description">
+                  <ul style="list-style-type:square;">
+                    <li>GPA: 4.0 / 4.0</li>
+                    <li>Awards and Honors: Dean’s High Honors List — multiple semesters</li>
+                    <li>Relevant Coursework: Dynamics, Thermodynamics, Fluid Mechanics, Chemistry of Materials,
+                      Statics and Strength of Materials, Computers in Mechanical Engineering, Mechanical Manufacturing
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </div>
           </section>
         </li>
 
         <!-- St. George International School -->
         <li>
-          <section class="education-card">
+          <section class="project-card">
+            <div class="project-visual">
+              <div class="project-date">Sep 2021 – May 2025</div>
+              <div class="education-progress" data-progress="100">
+                <svg class="progress-ring" viewBox="0 0 120 120">
+                  <!-- Background circle -->
+                  <circle class="progress-ring-bg" cx="60" cy="60" r="52" />
 
-            <div class="education-header">
-              <h3 class="post-title">St. George International School</h3>
-              <span class="education-date">
-                Sep 2021 – May 2025
-              </span>
+                  <!-- Animated progress circle -->
+                  <circle class="progress-ring-fill" cx="60" cy="60" r="52" />
+                </svg>
+
+                <div class="progress-content">
+                  <span class="progress-number">0</span>
+                  <span class="progress-percent">%</span>
+                  <span class="progress-label">Degree Progress</span>
+                </div>
+              </div>
             </div>
 
-            <p class="education-major">
-              Secondary Education
-            </p>
-
-            <hr class="education-divider">
-
-            <details class="education-details">
-              <summary>
-                <span class="details-label">View details</span>
-                <span class="details-arrow" aria-hidden="true">⌄</span>
-              </summary>
-
-              <div class="education-description">
-                <ul style="list-style-type:square;">
-                  <li>Cambridge International A Levels, STEM Track | Mathematics, Chemistry, Physics</li>
-                  <li>Honors: Valedictorian</li>
-                </ul>
+            <div class="project-content">
+              <h3 class="project-title">St. George International School</h3>
+              <p class="project-role">Secondary Education</p>
+              <div class="project-description">
+                Cambridge International A Levels
               </div>
-            </details>
 
+              <hr>
+
+              <details class="project-details">
+                <summary>
+                  <span class="details-label">View details</span>
+                  <span class="details-arrow" aria-hidden="true">⌄</span>
+                </summary>
+                <div class="project-description">
+                  <ul style="list-style-type:square;">
+                    <li>STEM Track: Mathematics, Chemistry, Physics</li>
+                    <li>Honors: Valedictorian</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
           </section>
         </li>
       </ul>
@@ -397,7 +422,10 @@
 
               <p class="project-role">Course Project</p>
               <div class="project-description">
-                Fabricated a precision machinist hammer for EMAE 160: Mechanical Manufacturing by executing manual turning, milling, and threading operations and applying Geometric Dimensioning and Tolerancing (GD&T) callouts, fits, and assembly drawings to translate 2D engineering prints into an accurate metal assembly.
+                Fabricated a precision machinist hammer for EMAE 160: Mechanical Manufacturing by executing manual
+                turning, milling, and threading operations and applying Geometric Dimensioning and Tolerancing (GD&T)
+                callouts, fits, and assembly drawings to translate 2D engineering prints into an accurate metal
+                assembly.
               </div>
 
               <hr>
@@ -410,7 +438,8 @@
 
                 <div class="project-description">
                   <ul style="list-style-type:square;">
-                    <li>Fabricated a custom multi-component machinist hammer from steel stock using manual lathes, vertical mills, taps, and dies.</li>
+                    <li>Fabricated a custom multi-component machinist hammer from steel stock using manual lathes,
+                      vertical mills, taps, and dies.</li>
                     <li>Executed machining operations from engineering blueprints and verified dimensional tolerances of
                       ±0.005 in using calibrated micrometers and dial calipers.</li>
                   </ul>
@@ -480,7 +509,8 @@
         <li>
           <section class="skill-card">
             <h3>CAD &amp; Design</h3>
-            <p>SolidWorks · Autodesk Fusion 360 · Engineering Drawings · GD&amp;T · Tolerance Analysis · Design for Manufacturability (DFM) · Rapid Prototyping</p>
+            <p>SolidWorks · Autodesk Fusion 360 · Engineering Drawings · GD&amp;T · Tolerance Analysis · Design for
+              Manufacturability (DFM) · Rapid Prototyping</p>
           </section>
         </li>
 
@@ -505,7 +535,7 @@
             </p>
           </section>
         </li>
-        
+
         <li>
           <section class="skill-card">
             <h3>Professional Skills</h3>
