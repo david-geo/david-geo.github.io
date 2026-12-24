@@ -47,3 +47,42 @@ document.querySelectorAll(".education-progress").forEach((element) => {
 
     observer.observe(element);
 });
+
+document.querySelectorAll(".skill-number").forEach((counter) => {
+    const target = Number(counter.dataset.count);
+    const duration = 800;
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                const startTime = performance.now();
+
+                function animate(currentTime) {
+                    const progress = Math.min(
+                        (currentTime - startTime) / duration,
+                        1
+                    );
+
+                    const eased = 1 - Math.pow(1 - progress, 3);
+
+                    const current = Math.floor(target * eased);
+
+                    counter.textContent = String(current).padStart(2, "0");
+
+                    if (progress < 1) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        counter.textContent = String(target).padStart(2, "0");
+                    }
+                }
+
+                requestAnimationFrame(animate);
+                observer.unobserve(counter);
+            }
+        });
+    }, {
+        threshold: 0.5
+    });
+
+    observer.observe(counter);
+});
