@@ -50,7 +50,7 @@ document.querySelectorAll(".education-progress").forEach((element) => {
 
 document.querySelectorAll(".skill-number").forEach((counter) => {
     const target = Number(counter.dataset.count);
-    const duration = 800;
+    const duration = 1800;
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
