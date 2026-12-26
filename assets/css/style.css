@@ -214,7 +214,7 @@ input:focus-visible + .slider, .resume-link:focus-visible, .mobile-brand-link:fo
     letter-spacing: .5px;
     text-transform: uppercase;
 }
-.intro-label { font: 600 .7rem sans-serif; letter-spacing: .12em; color: #5f7186; }
+.intro-label { font: 600 .7rem sans-serif; text-transform: uppercase; letter-spacing: .12em; color: #5f7186; }
 .dark .intro-label { color: #a8b8ca; }
 .post, .post-title-main { font-family: "Merriweather", serif; font-weight: 300; color: var(--body-copy); }
 .post-title-main { margin: 5px 0 10px; font-size: 28px; line-height: 1.3; }
@@ -236,7 +236,6 @@ input:focus-visible + .slider, .resume-link:focus-visible, .mobile-brand-link:fo
 .experience-header, .education-header { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
 .content h3 { margin: 0 0 6px; font-size: 21px; font-weight: 600; letter-spacing: -.5px; line-height: 1.35; color: var(--heading); }
 .experience-header h3, .education-header h3 { margin: 0; }
-/* .skill-card h3 { margin-bottom: 10px; font-size: 21px; letter-spacing: -.5px; } */
 .skill-card h3 {
     display: flex;
     align-items: baseline;
@@ -260,6 +259,59 @@ input:focus-visible + .slider, .resume-link:focus-visible, .mobile-brand-link:fo
 
     font-variant-numeric: tabular-nums;
 }
+.skill-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+
+    margin-top: 16px;
+    padding-top: 12px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+/* Label */
+.skill-links-label {
+    font-family: var(--mono-font, monospace);
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+    opacity: 0.7;
+}
+
+/* Links */
+.skill-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    font-family: var(--mono-font, monospace);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    color: var(--heading);
+    text-decoration: underline;
+    text-decoration-color: var(--muted);
+    text-underline-offset: 3px;
+
+    transition:
+        color 0.2s ease,
+        text-decoration-color 0.2s ease;
+}
+
+/* Hover */
+.skill-links a:hover {
+    color: var(--accent-color);
+    text-decoration-color: var(--accent-color);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
 .experience-date, .education-date, .project-date, .certification-date, .leadership-date { flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
 .project-date, .certification-date, .leadership-date { padding-top: 4px; }
 .experience-role, .education-major, .project-role, .content h4 { margin: 10px 0 0; font-size: 15px; font-weight: 600; color: var(--muted); }
