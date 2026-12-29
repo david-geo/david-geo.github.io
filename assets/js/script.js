@@ -10,14 +10,29 @@ document.querySelectorAll(".education-progress").forEach((element) => {
     circle.style.strokeDasharray = circumference;
     circle.style.strokeDashoffset = circumference;
 
+    let animationFrame;
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
+
             if (entry.isIntersecting) {
-                // Animate the circle
+                // Reset animation
+                cancelAnimationFrame(animationFrame);
+
+                circle.style.transition = "none";
+                circle.style.strokeDashoffset = circumference;
+                number.textContent = "0";
+
+                // Force reset before replay
+                circle.getBoundingClientRect();
+
+                circle.style.transition = "stroke-dashoffset 1.8s ease";
+
+                // Animate circle
                 circle.style.strokeDashoffset =
                     circumference * (1 - target / 100);
 
-                // Animate the counter
+                // Animate counter
                 const duration = 1800;
                 const startTime = performance.now();
 
@@ -25,20 +40,24 @@ document.querySelectorAll(".education-progress").forEach((element) => {
                     const elapsed = currentTime - startTime;
                     const progress = Math.min(elapsed / duration, 1);
 
-                    // Ease-out animation
                     const eased = 1 - Math.pow(1 - progress, 3);
 
                     number.textContent = Math.round(target * eased);
 
                     if (progress < 1) {
-                        requestAnimationFrame(updateCounter);
+                        animationFrame = requestAnimationFrame(updateCounter);
                     }
                 }
 
-                requestAnimationFrame(updateCounter);
+                animationFrame = requestAnimationFrame(updateCounter);
 
-                // Trigger only once
-                observer.unobserve(element);
+            } else {
+                // Reset when leaving viewport
+                cancelAnimationFrame(animationFrame);
+
+                circle.style.transition = "none";
+                circle.style.strokeDashoffset = circumference;
+                number.textContent = "0";
             }
         });
     }, {
@@ -50,11 +69,18 @@ document.querySelectorAll(".education-progress").forEach((element) => {
 
 document.querySelectorAll(".skill-number").forEach((counter) => {
     const target = Number(counter.dataset.count);
-    const duration = 1800;
+    const duration = 800;
+
+    let animationFrame;
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
+
             if (entry.isIntersecting) {
+                // Reset counter
+                cancelAnimationFrame(animationFrame);
+                counter.textContent = "00";
+
                 const startTime = performance.now();
 
                 function animate(currentTime) {
@@ -63,21 +89,26 @@ document.querySelectorAll(".skill-number").forEach((counter) => {
                         1
                     );
 
+                    // Ease-out animation
                     const eased = 1 - Math.pow(1 - progress, 3);
 
-                    const current = Math.floor(target * eased);
+                    const current = Math.round(target * eased);
 
                     counter.textContent = String(current).padStart(2, "0");
 
                     if (progress < 1) {
-                        requestAnimationFrame(animate);
+                        animationFrame = requestAnimationFrame(animate);
                     } else {
                         counter.textContent = String(target).padStart(2, "0");
                     }
                 }
 
-                requestAnimationFrame(animate);
-                observer.unobserve(counter);
+                animationFrame = requestAnimationFrame(animate);
+
+            } else {
+                // Reset when leaving viewport
+                cancelAnimationFrame(animationFrame);
+                counter.textContent = "00";
             }
         });
     }, {

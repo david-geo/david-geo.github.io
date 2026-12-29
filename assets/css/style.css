@@ -634,6 +634,14 @@ input:focus-visible+.slider,
     gap: 20px;
 }
 
+.section-description {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--muted);
+    background-color: transparent;
+}
+
 .content h3 {
     margin: 0 0 6px;
     font-size: 21px;
